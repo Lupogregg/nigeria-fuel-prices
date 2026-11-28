@@ -1544,7 +1544,7 @@
         "price": 1240.0,
         "unit": "NGN/litre",
         "price_type": "pump",
-        "price_type_inferred": true,
+        "price_type_inferred": false,
         "state": "FCT",
         "state_slug": "fct",
         "place": "Abuja",
@@ -1553,8 +1553,8 @@
         "direction": "down",
         "previous_price": null,
         "first_reported_at": "2026-11-27T14:08:10Z",
-        "last_reported_at": "2026-11-27T14:08:10Z",
-        "outlets": 1,
+        "last_reported_at": "2026-11-28T01:41:20Z",
+        "outlets": 2,
         "nbs_reference": {
           "price": 1602.64,
           "period": "2026-05"
@@ -1565,6 +1565,12 @@
             "title": "NNPCL Reduces Petrol Price to N1,240 Per Litre in Abuja",
             "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZXhpVHgwZy1HbDBqU2U4d1FMVmc1WFJEeDVXOUcxMjhJZHFiVHBPY0pqTTNlaUxTM21CN0w2RENlay0xcG00c1QxWUE4YkFUTHFpR01EU1ViQXY0R3dNM1BIVzd5eHpZODFZN0dsZGdhSHR0X09DZ0VUaWpaQ3cwU3BSczRHT1lfTWdFQUh2VDQxa2Nx?oc=5",
             "published_at": "2026-11-27T14:08:10Z"
+          },
+          {
+            "outlet": "Financial Watch",
+            "title": "Abuja Petrol Price Drops to N1,240 per Litre at NNPC Stations",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVV0Z3N6Z1lITkVGNU55cUVTcUR3OU53Wk50WEJZb19FbDNXVTdUbXIzbnpuR2xHUWVtY2ZKb2xzczFkZG83RW1fdVh2Z0ZDcVFiMHlCZUhWWkxZcWVLM19NSVZLbXVPZWVTXzBxZEdnN1ZwOGg0ZHdOUDBrSWozV2VOMTVSZ2lOZm1kU0Zfa25fUFQzU0ZEX20tLWxEc0pVRTVkc9IBrAFBVV95cUxQYnNnWlp6czItRWFEQXBhZVdSYW5jdl9rVVZTOG1uWlpLYW1zVTdrcVpmWElQS3h4Q0psV2cyR2xSa1N3WFhvUFhudEpsUEUxOGg2OVlGMFhsOG5uOVlOaWkwbFNNOXZYQlRCbDJMRy1acjRsUkVsVHg5UmFqTmlVSk4yRU12Qi1BdFlZMjh4MG1Ja1Bjd0ZPN1lsQ0Q0aC1QXzg3clBfaU5rVllS?oc=5",
+            "published_at": "2026-11-28T01:41:20Z"
           }
         ]
       },
