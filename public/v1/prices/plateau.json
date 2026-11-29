@@ -1536,67 +1536,8 @@
     }
   },
   "news_signals": {
-    "as_of": "2026-11-28",
+    "as_of": "2026-11-29",
     "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
-    "signals": [
-      {
-        "fuel": "pms",
-        "price": 1492.0,
-        "unit": "NGN/litre",
-        "price_type": "pump",
-        "price_type_inferred": false,
-        "state": "Plateau",
-        "state_slug": "plateau",
-        "place": "Plateau",
-        "marketer": null,
-        "marketer_label": null,
-        "direction": null,
-        "previous_price": null,
-        "first_reported_at": "2026-10-15T07:00:00Z",
-        "last_reported_at": "2026-10-15T07:00:00Z",
-        "outlets": 1,
-        "nbs_reference": {
-          "price": 1623.76,
-          "period": "2026-05"
-        },
-        "headlines": [
-          {
-            "outlet": "Premium Times Nigeria",
-            "title": "Plateau motorists pay ₦1,420 for petrol at NNPC stations as other outlets charge ₦1,492",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa3hXZXNHZHp1QzEzUF9iTFFBNGRnSVVrdVpJbnJ2aTY5bGtCSzZRS0gxX0J4SjBjSFRHbzFPdkRycDRGaGZUZGI1OEFCT1VIYjI3QUJxTG1MUjVGTm1lWHduZS1lMEV1OGMzOHNLUV9QRUp4dUVOVXM1VVlneVpHVXVfSHFNTFhlcTI2Mi1jYURJZWxqMkhLNWtWZlcydlpBQTFqRkM5V0lYR1Jya2JwM2lnc24tVnBTLUEyck9SLUE5TGw4NEVnbFk2NGtnLUN0WllvcndjZnNMQ3pzX2tLZE55ZUNaZjdkU0lqZnlsRQ?oc=5",
-            "published_at": "2026-10-15T07:00:00Z"
-          }
-        ]
-      },
-      {
-        "fuel": "pms",
-        "price": 1420.0,
-        "unit": "NGN/litre",
-        "price_type": "pump",
-        "price_type_inferred": false,
-        "state": "Plateau",
-        "state_slug": "plateau",
-        "place": "Plateau",
-        "marketer": "nnpc",
-        "marketer_label": "NNPC",
-        "direction": null,
-        "previous_price": null,
-        "first_reported_at": "2026-10-15T07:00:00Z",
-        "last_reported_at": "2026-10-15T07:00:00Z",
-        "outlets": 1,
-        "nbs_reference": {
-          "price": 1623.76,
-          "period": "2026-05"
-        },
-        "headlines": [
-          {
-            "outlet": "Premium Times Nigeria",
-            "title": "Plateau motorists pay ₦1,420 for petrol at NNPC stations as other outlets charge ₦1,492",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa3hXZXNHZHp1QzEzUF9iTFFBNGRnSVVrdVpJbnJ2aTY5bGtCSzZRS0gxX0J4SjBjSFRHbzFPdkRycDRGaGZUZGI1OEFCT1VIYjI3QUJxTG1MUjVGTm1lWHduZS1lMEV1OGMzOHNLUV9QRUp4dUVOVXM1VVlneVpHVXVfSHFNTFhlcTI2Mi1jYURJZWxqMkhLNWtWZlcydlpBQTFqRkM5V0lYR1Jya2JwM2lnc24tVnBTLUEyck9SLUE5TGw4NEVnbFk2NGtnLUN0WllvcndjZnNMQ3pzX2tLZE55ZUNaZjdkU0lqZnlsRQ?oc=5",
-            "published_at": "2026-10-15T07:00:00Z"
-          }
-        ]
-      }
-    ]
+    "signals": []
   }
 }
