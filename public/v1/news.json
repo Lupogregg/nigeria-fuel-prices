@@ -1,16 +1,80 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 146,
-    "headlines_in_window": 134,
-    "claims_published": 49,
-    "claims_withheld_low_confidence": 20,
+    "headlines_stored": 157,
+    "headlines_in_window": 144,
+    "claims_published": 53,
+    "claims_withheld_low_confidence": 21,
     "claims_rejected_implausible": 3
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 1190.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": true,
+      "state": "FCT",
+      "state_slug": "fct",
+      "place": "Abuja",
+      "marketer": "nnpc",
+      "marketer_label": "NNPC",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-01T21:54:00Z",
+      "last_reported_at": "2026-12-01T21:54:00Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1602.64,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Brand Icon Image",
+          "title": "NNPCL Cuts Petrol Price to N1,190 Per Litre in Abuja",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTV9pT1JxR2h2blgzZWM2akJXSm5sdVB4VS1aN1NhTFRXX0thajE4N2lYZVZzVmJOa1lBbndxMTl2OXBLc3VSYVZyY1JfMEZQN01iRF9taVkxT0sxb2FNbk5BQUdYM1pXT0dFWGx2U3I3bTNITmNCTWNyZENzeHZXcGJ2MDhHaFk?oc=5",
+          "published_at": "2026-12-01T21:54:00Z"
+        }
+      ]
+    },
+    {
+      "fuel": "pms",
+      "price": 1190.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": true,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "nnpc",
+      "marketer_label": "NNPC",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-01T17:25:12Z",
+      "last_reported_at": "2026-12-01T18:07:19Z",
+      "outlets": 2,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Nigerian Bulletin",
+          "title": "NNPCL Reduces Petrol Price by Another N50 Per Litre to N1,190",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRHo1ZGJsV21GQ04zenU5ZjlVV3JDeVBabmNVaTA4b3BWZXRMUzYwVTMtWDNSTTVLMHYzVkNubExVaU9lSFR3YXMyVmdYZGxyM2ZVOUpEZUJmcEFyWnNzamx4RzBhc19rM3ZKYks2RHowY3lzM0M2LV9Ob2JpdUVFcjd5Nk9NVExNdkxLSDhDdHR3bVVRejd3T3FlcmVSU1JaWkNF?oc=5",
+          "published_at": "2026-12-01T17:25:12Z"
+        },
+        {
+          "outlet": "ThePointNG",
+          "title": "Again, NNPCL slashes petrol price by N50/litre to N1,190",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObUk0WU1uVG1rR01WWjZ0ZTI1SjBSekJTTlhhdW5TQXdlbF9VX1k0N0RhMTRnN2ZMTlVNbmJvWGxqcFNiYlZDQ2kwVGNUeUVFUEVmZG5hUEtaaUIwY08xT1U0SVNlR0RCVUUyQkNLX0E5OEEyMTREc0Fqd2NDN3lOUjFxeWZNaGdpNHc?oc=5",
+          "published_at": "2026-12-01T18:07:19Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1039.0,
@@ -25,8 +89,8 @@
       "direction": "down",
       "previous_price": null,
       "first_reported_at": "2026-11-29T21:06:39Z",
-      "last_reported_at": "2026-11-29T21:06:39Z",
-      "outlets": 1,
+      "last_reported_at": "2026-12-01T00:00:17Z",
+      "outlets": 3,
       "nbs_reference": {
         "price": 1596.25,
         "period": "2026-05"
@@ -37,6 +101,18 @@
           "title": "Dangote Refinery reduces petrol price again to N1,039 per litre",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXdoemg5NFFyQ1NEQ2pLTlFkSklkc3JEbDM4NDlNaVZXd2hPNnBuNnZla2h4TW5zcHo0SWxacjVPVV9ZY1NkQ2xQLWpYWUwyVDhQSnhtM18xRkpiNUkxUlJMTmdCWEJCUThFWUJUQ3FSS3l3OWZYQzVMX0RKTlpLZHRyNk9MelN3WERmVnYzbHlhc0J5YmliRHJUT2lEQnVSWWc?oc=5",
           "published_at": "2026-11-29T21:06:39Z"
+        },
+        {
+          "outlet": "MSME Africa",
+          "title": "Dangote Reduces Petrol Price Again to ₦1,039 Per Litre – Will Nigerians",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNXRXREI0V0Q4TGIzZE1YQU5lZmxzc2s5X1VFdGVuVVlCejhjZ1B5WGVXQ0NCMEVwVUZqSXZuS0twUDBjcUxJOVlfWUd0YjF4ZlZXby14MXZlQmhZaVFtcmZXeGFFR2Z4S3ZNS1RPWHFzZVoyUU0tOGxSLWVNLWRKdU93bHk4V0h6MExuczBFUkZsb1RVQ3VxSmRjS1U0S2RyUEFoUC1odGRXMDhLdG0wUTJDWkE0WEhPbm56ZnNYSzh1WFVDWVBFQkNVelVHRVhi?oc=5",
+          "published_at": "2026-11-30T14:53:47Z"
+        },
+        {
+          "outlet": "Financial Watch",
+          "title": "Market survey puts Dangote refinery petrol at ₦1,039 per litre",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM2ZGSTdTVWlTWkxQN0tNODQ3ZzhLMkV5MGVST09GMUhsaWpCNEVGVlJScG9KVXdjSVZaYl8yMGo3eFkxNnU3NDh6NDJNLTdubU1sV2FBVk1LVFhPeHlUSEFBR2dVNU1vWHRBTkdmbnJVaUZRYzdDQ1ZDQnBDX1pvOUpEczVSN1J0dnc4NXJMSzE2OVZibWYzNTFsNNIBowFBVV95cUxPLXJPaGV1V2dJWk13NEpuaE5VQmZscm0xT251ZnpQdklaNG4zMnQtdEhkOUlvM2JWajhLVENETFVCTE5kMGhnS2ZRcnhseGI5aERQSXV2WjVMWktsVlpreExvanVCR1Z4QmhoZGNUNkFIUGc1Y3BwNnN3THFIUHE2WnhQRU9sdl85U00zMTAxRnEwY21vX0k0NGxXaEVpaW1oZWE4?oc=5",
+          "published_at": "2026-12-01T00:00:17Z"
         }
       ]
     },
@@ -747,20 +823,14 @@
       "marketer_label": "NNPC",
       "direction": "up",
       "previous_price": null,
-      "first_reported_at": "2026-10-18T07:00:00Z",
+      "first_reported_at": "2026-10-19T07:00:00Z",
       "last_reported_at": "2026-10-19T07:00:00Z",
-      "outlets": 2,
+      "outlets": 1,
       "nbs_reference": {
         "price": 1596.25,
         "period": "2026-05"
       },
       "headlines": [
-        {
-          "outlet": "Arise News",
-          "title": "NNPC Raises Petrol Price To ₦1,405 Amid Fuel Discount Controversy",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOHROWE11TlVrbHAxdENlamZESXF1SnhiMERpQ1RtVEJ4QVRqcmRwbElPTThXa1M0ajZrM1d0RHNRYkhILXpFZmtHM0VXQzVKTDZjMl81VHlWRHYwUE5ram9sTzdMNUx0YjBxV3FoeGg0WlpzcjQtMkx3eEJfUTkwWDc3T194d3dBbVJVaUt0dVFxUmZ1T3FHd1p3?oc=5",
-          "published_at": "2026-10-18T07:00:00Z"
-        },
         {
           "outlet": "Legit News",
           "title": "N1,405: NNPC Increases Petrol Price by N30, Marketers Release New Rates",
