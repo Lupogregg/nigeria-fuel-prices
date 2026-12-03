@@ -1,45 +1,16 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 157,
+    "headlines_stored": 159,
     "headlines_in_window": 144,
-    "claims_published": 53,
+    "claims_published": 54,
     "claims_withheld_low_confidence": 21,
     "claims_rejected_implausible": 3
   },
   "signals": [
-    {
-      "fuel": "pms",
-      "price": 1190.0,
-      "unit": "NGN/litre",
-      "price_type": "pump",
-      "price_type_inferred": true,
-      "state": "FCT",
-      "state_slug": "fct",
-      "place": "Abuja",
-      "marketer": "nnpc",
-      "marketer_label": "NNPC",
-      "direction": "down",
-      "previous_price": null,
-      "first_reported_at": "2026-12-01T21:54:00Z",
-      "last_reported_at": "2026-12-01T21:54:00Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1602.64,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "Brand Icon Image",
-          "title": "NNPCL Cuts Petrol Price to N1,190 Per Litre in Abuja",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTV9pT1JxR2h2blgzZWM2akJXSm5sdVB4VS1aN1NhTFRXX0thajE4N2lYZVZzVmJOa1lBbndxMTl2OXBLc3VSYVZyY1JfMEZQN01iRF9taVkxT0sxb2FNbk5BQUdYM1pXT0dFWGx2U3I3bTNITmNCTWNyZENzeHZXcGJ2MDhHaFk?oc=5",
-          "published_at": "2026-12-01T21:54:00Z"
-        }
-      ]
-    },
     {
       "fuel": "pms",
       "price": 1190.0,
@@ -54,8 +25,8 @@
       "direction": "down",
       "previous_price": null,
       "first_reported_at": "2026-12-01T17:25:12Z",
-      "last_reported_at": "2026-12-01T18:07:19Z",
-      "outlets": 2,
+      "last_reported_at": "2026-12-03T04:30:48Z",
+      "outlets": 3,
       "nbs_reference": {
         "price": 1596.25,
         "period": "2026-05"
@@ -72,6 +43,47 @@
           "title": "Again, NNPCL slashes petrol price by N50/litre to N1,190",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObUk0WU1uVG1rR01WWjZ0ZTI1SjBSekJTTlhhdW5TQXdlbF9VX1k0N0RhMTRnN2ZMTlVNbmJvWGxqcFNiYlZDQ2kwVGNUeUVFUEVmZG5hUEtaaUIwY08xT1U0SVNlR0RCVUUyQkNLX0E5OEEyMTREc0Fqd2NDN3lOUjFxeWZNaGdpNHc?oc=5",
           "published_at": "2026-12-01T18:07:19Z"
+        },
+        {
+          "outlet": "The Sun Nigeria",
+          "title": "NNPCL cuts petrol price by N50 to N1,190 per litre",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9teDBFbVFXakJEUW5qbnlMZWJXZnRnZVNCVEFLZjNvSFlVZkJwTXZIMG41ejZHRXRGR3pJVV82bUpDZm5TX2ZlRGpuVnpqc3RoUldWeGNtU21LdkhyQU1XbThiaDVhX2pCREIzR1EzR04wdHZjdnM4?oc=5",
+          "published_at": "2026-12-03T04:30:48Z"
+        }
+      ]
+    },
+    {
+      "fuel": "pms",
+      "price": 1190.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": false,
+      "state": "FCT",
+      "state_slug": "fct",
+      "place": "Abuja",
+      "marketer": "nnpc",
+      "marketer_label": "NNPC",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-01T21:54:00Z",
+      "last_reported_at": "2026-12-02T08:08:39Z",
+      "outlets": 2,
+      "nbs_reference": {
+        "price": 1602.64,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Brand Icon Image",
+          "title": "NNPCL Cuts Petrol Price to N1,190 Per Litre in Abuja",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTV9pT1JxR2h2blgzZWM2akJXSm5sdVB4VS1aN1NhTFRXX0thajE4N2lYZVZzVmJOa1lBbndxMTl2OXBLc3VSYVZyY1JfMEZQN01iRF9taVkxT0sxb2FNbk5BQUdYM1pXT0dFWGx2U3I3bTNITmNCTWNyZENzeHZXcGJ2MDhHaFk?oc=5",
+          "published_at": "2026-12-01T21:54:00Z"
+        },
+        {
+          "outlet": "Financial Watch",
+          "title": "NNPC stations in Abuja cut petrol to ₦1,190 a litre",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlp3WnczOGJVSlhRR1N0blRXTVZzdERiMmFtZS1EbU42LS1MdTVwNWdpQ0VSaDRldTYyVHF4OGdFYnJWV1ZGbkpjcDNETTRadXV1RjJSQ1pVSUgtaEh3NG9NVHVyeWdwT01tS05PQkR4Z28yRWJYeVV6Y2lvbV80d2pnRl9uUTZPWjVCRkdB0gGWAUFVX3lxTE9wY0xZcWZWRUhMTlFRN1RxaEh2YlBZaTRUNjRQRkdKX2I4YnF2ZkNVTDNQYzdqQjl1RnI4cHE5SXJzXzhQWVN5aEc3QTAwVUVYOXF2ck9aaHhHOHhidnBLSWZMSENzdzJVRWJaN0RvakNRZlRuN1dfenRHcXRFVHFndlVwNGNpZlhUVzNUWTA5ZGlrNkdEdw?oc=5",
+          "published_at": "2026-12-02T08:08:39Z"
         }
       ]
     },
@@ -807,35 +819,6 @@
           "title": "Dangote Cuts Petrol Price to N1,215 as NNPC, MRS, Other Filling Stations Prepare New Rates",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWJOckhlcndMT21wQl9oenJERkVZNVhHLUIwLVVyV29VaFNoU0hZdnRZbmJxV1lLWC13b0ZMcmNzWllFU0dwVFVkMGVieXRmNkFsbEpqZ3ZFVTRqVWFzWTVzcE1PQ2JENDFBNlY4V0Y5T3ExV3RwOGwybXdmTE9FY0hXcUE5cXBjNXUydGRVdVFOMGt2UWRFWWp2UDRrWEhuTlJITldwbFBEVXVfXzJ3U1VNWHFCdkd6MUpzOFB3?oc=5",
           "published_at": "2026-11-02T11:51:52Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1405.0,
-      "unit": "NGN/litre",
-      "price_type": "pump",
-      "price_type_inferred": true,
-      "state": null,
-      "state_slug": null,
-      "place": null,
-      "marketer": "nnpc",
-      "marketer_label": "NNPC",
-      "direction": "up",
-      "previous_price": null,
-      "first_reported_at": "2026-10-19T07:00:00Z",
-      "last_reported_at": "2026-10-19T07:00:00Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1596.25,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "Legit News",
-          "title": "N1,405: NNPC Increases Petrol Price by N30, Marketers Release New Rates",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNXg5czVhNTE4RUxaWlMyS1d6S18zcmJZNGF0eXA5MlhwRXM3bTkyV04zRS1tSUt3ME5ORTJ6cngxbnBiMUY1SjFjbm5rSWlFUm9JVTFZaW5fYkxod3hqWndldV9WWlVtSVVDU1AtVncyVG5RY3JtazRKSVJ4aWpUTkdvb1hrbWNHa1hPX2s5ZnVORHVCSEVSYy1welk3cTU3ODB0RFlaalZvYkJfckNuUnJ3TFFOWnU5dkRZM1hPOFUzVnZ3RUNN?oc=5",
-          "published_at": "2026-10-19T07:00:00Z"
         }
       ]
     }

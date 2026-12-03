@@ -1536,7 +1536,7 @@
     }
   },
   "news_signals": {
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
     "signals": [
       {
@@ -1544,7 +1544,7 @@
         "price": 1190.0,
         "unit": "NGN/litre",
         "price_type": "pump",
-        "price_type_inferred": true,
+        "price_type_inferred": false,
         "state": "FCT",
         "state_slug": "fct",
         "place": "Abuja",
@@ -1553,8 +1553,8 @@
         "direction": "down",
         "previous_price": null,
         "first_reported_at": "2026-12-01T21:54:00Z",
-        "last_reported_at": "2026-12-01T21:54:00Z",
-        "outlets": 1,
+        "last_reported_at": "2026-12-02T08:08:39Z",
+        "outlets": 2,
         "nbs_reference": {
           "price": 1602.64,
           "period": "2026-05"
@@ -1565,6 +1565,12 @@
             "title": "NNPCL Cuts Petrol Price to N1,190 Per Litre in Abuja",
             "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTV9pT1JxR2h2blgzZWM2akJXSm5sdVB4VS1aN1NhTFRXX0thajE4N2lYZVZzVmJOa1lBbndxMTl2OXBLc3VSYVZyY1JfMEZQN01iRF9taVkxT0sxb2FNbk5BQUdYM1pXT0dFWGx2U3I3bTNITmNCTWNyZENzeHZXcGJ2MDhHaFk?oc=5",
             "published_at": "2026-12-01T21:54:00Z"
+          },
+          {
+            "outlet": "Financial Watch",
+            "title": "NNPC stations in Abuja cut petrol to ₦1,190 a litre",
+            "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYlp3WnczOGJVSlhRR1N0blRXTVZzdERiMmFtZS1EbU42LS1MdTVwNWdpQ0VSaDRldTYyVHF4OGdFYnJWV1ZGbkpjcDNETTRadXV1RjJSQ1pVSUgtaEh3NG9NVHVyeWdwT01tS05PQkR4Z28yRWJYeVV6Y2lvbV80d2pnRl9uUTZPWjVCRkdB0gGWAUFVX3lxTE9wY0xZcWZWRUhMTlFRN1RxaEh2YlBZaTRUNjRQRkdKX2I4YnF2ZkNVTDNQYzdqQjl1RnI4cHE5SXJzXzhQWVN5aEc3QTAwVUVYOXF2ck9aaHhHOHhidnBLSWZMSENzdzJVRWJaN0RvakNRZlRuN1dfenRHcXRFVHFndlVwNGNpZlhUVzNUWTA5ZGlrNkdEdw?oc=5",
+            "published_at": "2026-12-02T08:08:39Z"
           }
         ]
       },
