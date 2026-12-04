@@ -1536,9 +1536,38 @@
     }
   },
   "news_signals": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
     "signals": [
+      {
+        "fuel": "pms",
+        "price": 1150.0,
+        "unit": "NGN/litre",
+        "price_type": "ex_depot",
+        "price_type_inferred": false,
+        "state": "Lagos",
+        "state_slug": "lagos",
+        "place": "Lagos",
+        "marketer": null,
+        "marketer_label": null,
+        "direction": "up",
+        "previous_price": null,
+        "first_reported_at": "2026-12-03T08:02:54Z",
+        "last_reported_at": "2026-12-03T08:02:54Z",
+        "outlets": 1,
+        "nbs_reference": {
+          "price": 1596.25,
+          "period": "2026-05"
+        },
+        "headlines": [
+          {
+            "outlet": "Financial Watch",
+            "title": "Pinnacle raises Lagos depot petrol price to ₦1,150 a litre",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN2tLS3o0SURILW50T3ZNdXBsN25tSFJsM0RrRVFMenFRTno5Qy1uYV9UWVIwbFNiR2F4OG9aQ2JHZVRuVnZ1NDh3aTAyQ0FtOWhyWnJxTHJKdGdFVzRhdFR3VE9jOEN0bUwzSkN1bU9LSXNXOFNMOXBtMDVCTDBZWHlhaUdEbmhrckhHZjRkZkE1cDNUWnlZSWowSFZORkXSAacBQVVfeXFMUF93M1E2ZjA1S3NPWnJ3alNqcXp1VzBZWFk2VnQtV2hPRGVqVG1CdmpIb3dmTHR5Y3VFQnNQSDZSTWRXaFQ5UTlUNGRBbm9qMmp0cGJKbGgwNHBrbE9EMDBIZlN1TXNIRjFOeUprZ2I2Z25jMjAwcXY4aEV5NzlwQWlDNkk4aG5oZnBIUzhZZ2NheTBQenNvMHpSNXZTNEM0WUhsaFVlVWM?oc=5",
+            "published_at": "2026-12-03T08:02:54Z"
+          }
+        ]
+      },
       {
         "fuel": "pms",
         "price": 1055.0,
