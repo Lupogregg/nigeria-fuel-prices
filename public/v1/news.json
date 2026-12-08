@@ -1,16 +1,45 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 173,
-    "headlines_in_window": 152,
-    "claims_published": 56,
-    "claims_withheld_low_confidence": 24,
+    "headlines_stored": 180,
+    "headlines_in_window": 158,
+    "claims_published": 57,
+    "claims_withheld_low_confidence": 28,
     "claims_rejected_implausible": 3
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 1080.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": false,
+      "state": "FCT",
+      "state_slug": "fct",
+      "place": "Abuja",
+      "marketer": null,
+      "marketer_label": null,
+      "direction": null,
+      "previous_price": null,
+      "first_reported_at": "2026-12-07T11:21:37Z",
+      "last_reported_at": "2026-12-07T11:21:37Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1602.64,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Galaxy Television",
+          "title": "Nigeria begins E10 petrol pilot, sells litre at N1,080 in Abuja",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0EzMjN2bVkxMkktVmp3aFFPQ19JSGJ0enpoNDBNelZZNlVUUFNTUWN1WmpMQmRrQ2JNbkhlZ3hUZUR5MVRpZkx4M2hOSlZ1Wm93X05zTHY0UG9TMXBqbHVoRmhCQTNLSkE1TU9VTTVpOV8wQmRTa2ExUVhOOWJtZ2pCZl9UVk5aTk5WN0lOZkwxbkYtQWhua0o0VG1MNTZEZmNuWmhTLV8?oc=5",
+          "published_at": "2026-12-07T11:21:37Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1190.0,
