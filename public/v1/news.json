@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 191,
-    "headlines_in_window": 169,
+    "headlines_stored": 193,
+    "headlines_in_window": 171,
     "claims_published": 57,
-    "claims_withheld_low_confidence": 36,
+    "claims_withheld_low_confidence": 37,
     "claims_rejected_implausible": 3
   },
   "signals": [
