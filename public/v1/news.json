@@ -1,16 +1,45 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 193,
-    "headlines_in_window": 171,
-    "claims_published": 57,
+    "headlines_stored": 194,
+    "headlines_in_window": 172,
+    "claims_published": 58,
     "claims_withheld_low_confidence": 37,
     "claims_rejected_implausible": 3
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 1145.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": true,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "mrs",
+      "marketer_label": "MRS",
+      "direction": "down",
+      "previous_price": 1190.0,
+      "first_reported_at": "2026-12-09T17:30:01Z",
+      "last_reported_at": "2026-12-09T17:30:01Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "TheRadar",
+          "title": "MRS petrol is ₦1,145 a litre on 9 December, down from ₦1,190",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPamw2LUZobmx6QWhuaE5wZ1owdFdCSk5Ec0xFSkItVGRmMldTQ1lGQnRjVEtNdGxTcGZ5bnNpdlFVRkU5aDQxWUhPNnRrV0x4M3ZGR2d6WmtYY2ZHZXZQWHdGMUs0ajV0VW51OTlwRlhONHY1QXdYVXBoWl9jeVRSZk9uMXVjb3hfVDZkbDhudG1ZcHVSamxtQndn?oc=5",
+          "published_at": "2026-12-09T17:30:01Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1080.0,
