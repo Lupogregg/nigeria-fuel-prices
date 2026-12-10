@@ -4,13 +4,42 @@
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 194,
-    "headlines_in_window": 172,
-    "claims_published": 58,
+    "headlines_stored": 197,
+    "headlines_in_window": 175,
+    "claims_published": 59,
     "claims_withheld_low_confidence": 37,
     "claims_rejected_implausible": 3
   },
   "signals": [
+    {
+      "fuel": "ago",
+      "price": 1500.0,
+      "unit": "NGN/litre",
+      "price_type": "ex_depot",
+      "price_type_inferred": true,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "dangote",
+      "marketer_label": "Dangote Refinery",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-10T14:22:25Z",
+      "last_reported_at": "2026-12-10T14:22:25Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 3277.47,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Business News Nigeria",
+          "title": "Dangote cuts diesel price by N95 to N1,500 per litre",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNVdEVmlPaWhkcTVFcGt3ZlFYdUphNG82OVU2aVRPOWlUajl4QlZrc0ZmWlNKa1ltdXZ0eVcwZUNHOEVPS0MzemJURWlWWjJqbVVKQ0t3UTZLbUtrVGVYeFh6TFBoYm04YmxWYmhVVXdEeGFKNGUyZVlrQ1JiMHJucDB6YWFlU2VqQ19SX0RuNndkNFJy?oc=5",
+          "published_at": "2026-12-10T14:22:25Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1145.0,
