@@ -1,14 +1,14 @@
 {
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 197,
-    "headlines_in_window": 175,
-    "claims_published": 59,
-    "claims_withheld_low_confidence": 37,
-    "claims_rejected_implausible": 3
+    "headlines_stored": 202,
+    "headlines_in_window": 180,
+    "claims_published": 60,
+    "claims_withheld_low_confidence": 38,
+    "claims_rejected_implausible": 4
   },
   "signals": [
     {
@@ -16,7 +16,7 @@
       "price": 1500.0,
       "unit": "NGN/litre",
       "price_type": "ex_depot",
-      "price_type_inferred": true,
+      "price_type_inferred": false,
       "state": null,
       "state_slug": null,
       "place": null,
@@ -25,8 +25,8 @@
       "direction": "down",
       "previous_price": null,
       "first_reported_at": "2026-12-10T14:22:25Z",
-      "last_reported_at": "2026-12-10T14:22:25Z",
-      "outlets": 1,
+      "last_reported_at": "2026-12-11T14:45:40Z",
+      "outlets": 2,
       "nbs_reference": {
         "price": 3277.47,
         "period": "2026-05"
@@ -37,6 +37,12 @@
           "title": "Dangote cuts diesel price by N95 to N1,500 per litre",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNVdEVmlPaWhkcTVFcGt3ZlFYdUphNG82OVU2aVRPOWlUajl4QlZrc0ZmWlNKa1ltdXZ0eVcwZUNHOEVPS0MzemJURWlWWjJqbVVKQ0t3UTZLbUtrVGVYeFh6TFBoYm04YmxWYmhVVXdEeGFKNGUyZVlrQ1JiMHJucDB6YWFlU2VqQ19SX0RuNndkNFJy?oc=5",
           "published_at": "2026-12-10T14:22:25Z"
+        },
+        {
+          "outlet": "TheRadar",
+          "title": "Diesel drops to ₦1,500 a litre at Dangote's gantry, ₦220 below its November price",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTHhxZjRUb1J3V2dILUttVE5uejZaUi1ZWVp0bS1xX3lGblRLUklFN3ZsTV9wa2VLanhVcEM2WnlSSkVrTXpPRjhhYy1Tc0Y5LUVIcUtUMkFDQlBRemRid2xleldkWlB4dEFEUlRrdGc2OVdGSm4wUjNKMDFEbl9ub1B2TWpNUEJ3NXd2UUxIMkc5bldrcVhERWdCOWZfSWV1LVVRNEtXRzlzT0FrVW9UY3V0X0Rwdw?oc=5",
+          "published_at": "2026-12-11T14:45:40Z"
         }
       ]
     },
