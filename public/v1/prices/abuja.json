@@ -1541,6 +1541,35 @@
     "signals": [
       {
         "fuel": "pms",
+        "price": 1243.0,
+        "unit": "NGN/litre",
+        "price_type": "pump",
+        "price_type_inferred": true,
+        "state": "FCT",
+        "state_slug": "fct",
+        "place": "Abuja",
+        "marketer": null,
+        "marketer_label": null,
+        "direction": null,
+        "previous_price": null,
+        "first_reported_at": "2026-12-13T10:28:05Z",
+        "last_reported_at": "2026-12-13T10:28:05Z",
+        "outlets": 1,
+        "nbs_reference": {
+          "price": 1602.64,
+          "period": "2026-05"
+        },
+        "headlines": [
+          {
+            "outlet": "TheRadar",
+            "title": "Abuja petrol price: AA Rano ₦1,200, MRS ₦1,243 a litre",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbTUzdXdGODVVN25FX3BZcUtBUjh0QUh3VENwU3VUcllfYkdoQnVtTUJpRVYtNFZUSzFFNnZrbXR3TkY2OFlPcnhkWnZGRkFOOFl4LUVKWVF1Yy1yVTAtaGY0N0JSdC1DelB3Q3kxbnpzZGdoWG9ybWc0UjZHM0JUZGlGdHpOOGxzblZBY3RzZWd2THFGSXVvajRMQWpzNkUxVjZISGt6cjNzNm1mcEl6UUY1UEZoMkN0TUl1Yg?oc=5",
+            "published_at": "2026-12-13T10:28:05Z"
+          }
+        ]
+      },
+      {
+        "fuel": "pms",
         "price": 1080.0,
         "unit": "NGN/litre",
         "price_type": "pump",
