@@ -1,16 +1,45 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 208,
-    "headlines_in_window": 184,
-    "claims_published": 61,
-    "claims_withheld_low_confidence": 41,
+    "headlines_stored": 212,
+    "headlines_in_window": 185,
+    "claims_published": 62,
+    "claims_withheld_low_confidence": 42,
     "claims_rejected_implausible": 4
   },
   "signals": [
+    {
+      "fuel": "ago",
+      "price": 1485.0,
+      "unit": "NGN/litre",
+      "price_type": "ex_depot",
+      "price_type_inferred": false,
+      "state": "Lagos",
+      "state_slug": "lagos",
+      "place": "Lagos",
+      "marketer": null,
+      "marketer_label": null,
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-14T02:05:00Z",
+      "last_reported_at": "2026-12-14T02:05:00Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 3277.47,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Tribune Online",
+          "title": "Lagos depots cut diesel price to N1,485, offer businesses relief",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFd0p3akF2bHhSMGxMbWRNMjVqZ2JKRUhUaHhzWUZ3NEJTeThqb21KSTEyZUdHbmRxV3l2MHROakxUZ2cybmt0Wnc4YndWNnc?oc=5",
+          "published_at": "2026-12-14T02:05:00Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1243.0,
