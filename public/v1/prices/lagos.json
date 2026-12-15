@@ -1536,9 +1536,67 @@
     }
   },
   "news_signals": {
-    "as_of": "2026-12-14",
+    "as_of": "2026-12-15",
     "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
     "signals": [
+      {
+        "fuel": "pms",
+        "price": 1084.0,
+        "unit": "NGN/litre",
+        "price_type": "ex_depot",
+        "price_type_inferred": true,
+        "state": "Lagos",
+        "state_slug": "lagos",
+        "place": "Lagos",
+        "marketer": "dangote",
+        "marketer_label": "Dangote Refinery",
+        "direction": "down",
+        "previous_price": null,
+        "first_reported_at": "2026-12-15T03:15:04Z",
+        "last_reported_at": "2026-12-15T03:15:04Z",
+        "outlets": 1,
+        "nbs_reference": {
+          "price": 1596.25,
+          "period": "2026-05"
+        },
+        "headlines": [
+          {
+            "outlet": "Vanguard News",
+            "title": "Dangote, Pinnacle cut petrol prices to ₦1,082, ₦1,084 in Lagos",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjQ1NUR5WTBialhwVFRyZXk0aUN2WnlHZzBEc01vMGc5YVBuSkV1dUxobTRQRHltaVg4S2E1WXNZdTJmYVJqN3F2dHlpRzF0V3JzeTZ0NHg0alRDeDRnVXNtcWtONERDeDZfY3RfdHBCdkZySy1GMVNzbUpnb0lzQkluRXIwNDNFTm1yTkdPdVRRODZISzExRGJ3OXEyQ3k3cnN2ak9yc3hVdDcybTRUU9IBtgFBVV95cUxOLWlmU0JSSVBHdklPWkY4ZVhFYUg0aTA5SUtQZFFqeWxoeHhpcDI5ZGllYTVOb2ZaVWhkaXNsb2M3VVhtcXZuYjdDdG96a0RrRHBOeVVDaDFWQlJGN2lVdmtiUkdDRW5yTGt2cW0wTFIxZGNvREM1c0hsS0EzaHhpdkl0Z1JtLU1DTGZ5SldBbm9lNWdNSGVJNlJGNERRLWRVVi1mYkZfUlYzU2syaDVQZHRJOWl5dw?oc=5",
+            "published_at": "2026-12-15T03:15:04Z"
+          }
+        ]
+      },
+      {
+        "fuel": "pms",
+        "price": 1082.0,
+        "unit": "NGN/litre",
+        "price_type": "ex_depot",
+        "price_type_inferred": true,
+        "state": "Lagos",
+        "state_slug": "lagos",
+        "place": "Lagos",
+        "marketer": "dangote",
+        "marketer_label": "Dangote Refinery",
+        "direction": "down",
+        "previous_price": null,
+        "first_reported_at": "2026-12-15T03:15:04Z",
+        "last_reported_at": "2026-12-15T03:15:04Z",
+        "outlets": 1,
+        "nbs_reference": {
+          "price": 1596.25,
+          "period": "2026-05"
+        },
+        "headlines": [
+          {
+            "outlet": "Vanguard News",
+            "title": "Dangote, Pinnacle cut petrol prices to ₦1,082, ₦1,084 in Lagos",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjQ1NUR5WTBialhwVFRyZXk0aUN2WnlHZzBEc01vMGc5YVBuSkV1dUxobTRQRHltaVg4S2E1WXNZdTJmYVJqN3F2dHlpRzF0V3JzeTZ0NHg0alRDeDRnVXNtcWtONERDeDZfY3RfdHBCdkZySy1GMVNzbUpnb0lzQkluRXIwNDNFTm1yTkdPdVRRODZISzExRGJ3OXEyQ3k3cnN2ak9yc3hVdDcybTRUU9IBtgFBVV95cUxOLWlmU0JSSVBHdklPWkY4ZVhFYUg0aTA5SUtQZFFqeWxoeHhpcDI5ZGllYTVOb2ZaVWhkaXNsb2M3VVhtcXZuYjdDdG96a0RrRHBOeVVDaDFWQlJGN2lVdmtiUkdDRW5yTGt2cW0wTFIxZGNvREM1c0hsS0EzaHhpdkl0Z1JtLU1DTGZ5SldBbm9lNWdNSGVJNlJGNERRLWRVVi1mYkZfUlYzU2syaDVQZHRJOWl5dw?oc=5",
+            "published_at": "2026-12-15T03:15:04Z"
+          }
+        ]
+      },
       {
         "fuel": "ago",
         "price": 1485.0,
