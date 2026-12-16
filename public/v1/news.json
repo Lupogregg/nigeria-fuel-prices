@@ -4,13 +4,42 @@
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 224,
-    "headlines_in_window": 195,
-    "claims_published": 64,
-    "claims_withheld_low_confidence": 50,
+    "headlines_stored": 226,
+    "headlines_in_window": 197,
+    "claims_published": 65,
+    "claims_withheld_low_confidence": 51,
     "claims_rejected_implausible": 4
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 900.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": true,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "ipman",
+      "marketer_label": "Independent marketers (IPMAN)",
+      "direction": null,
+      "previous_price": null,
+      "first_reported_at": "2026-12-16T15:51:36Z",
+      "last_reported_at": "2026-12-16T15:51:36Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "TheRadar",
+          "title": "Petrol below ₦900 needs crude under $70, IPMAN says",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaG9tNlhlWmt4aGphYURNdUxIX3lrQzJnY1VLUDZhTng5cGhmT1JkU0tlckEwcWpNZzYzVmVOMmlRYTJvVm9mNVJVSHlQeVZUeGw1STRmLVFnQzlzcFJxSGlWVlI2dHRCb0ZOdHhfTUdqTXVVejZLWVEyZ3lZMVBoeUtMejNNSURhNjVyLW5GYS1WdWJ4XzQxd1Y5VHRNM0lUbUVxMGtuOGFvQ3lCR2Q5TmpaS3ZXNjdONXc?oc=5",
+          "published_at": "2026-12-16T15:51:36Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1205.0,
