@@ -4,9 +4,9 @@
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 230,
-    "headlines_in_window": 195,
-    "claims_published": 66,
+    "headlines_stored": 231,
+    "headlines_in_window": 196,
+    "claims_published": 67,
     "claims_withheld_low_confidence": 51,
     "claims_rejected_implausible": 4
   },
@@ -66,6 +66,12 @@
           "title": "Dangote Refinery Cuts Diesel Price by N120 to N1,380 Per Litre, Undercuts Private Depots",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0pCSHNDWDk1dmlQSFFDZjAtblBldTlVMFlzRFZRM3M4U18xWXNUelp5b1pkRXdpamY0R0NLZndCalZQeFRoRV9UajAtUUpqMWl2T1dkR3g1MFJncWptU1UyVC1acUhNWGN4a2hIeVZRM0lwWnhxV19MTDFSV3ViSk5YUHotR3Nubm50bVBLVE93LWpyS0xPT0EwdVNSXzdybmtYWnkyclpjWEs2NUdhV09rSE1jaHo3SFMyUHE2cV92YU9RM1YwSmJXSmREQQ?oc=5",
           "published_at": "2026-12-17T07:17:24Z"
+        },
+        {
+          "outlet": "TheRadar",
+          "title": "Dangote cuts diesel to ₦1,380 at the gantry: will pump prices, fares and food costs follow?",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUlHcS01WXVBZEx0MHZmVXlrZ2pQV0UzT3IxNmcwYzBkMEo4RzhPcVJYOFlEMXJ0VWlraXJoUWtvVGNHQlpvUFZJQ2UxVEotdDJFRTdVbktjYUlBLWUwbmpzc25XdkdxeVFZUFNrSmFqajIzdm80UlZVVFcyRlRUTWNZOXVMUXNLNzNZNlJRRDh3Ti1naHV6V2l0TGpreDVudjJzeEdsNDU5SkZyU2RlUlZnT25XQXhhLWxvcA?oc=5",
+          "published_at": "2026-12-17T08:00:50Z"
         },
         {
           "outlet": "TheRadar",
