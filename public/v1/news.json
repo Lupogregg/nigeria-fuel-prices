@@ -4,13 +4,77 @@
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 226,
-    "headlines_in_window": 191,
-    "claims_published": 63,
+    "headlines_stored": 230,
+    "headlines_in_window": 195,
+    "claims_published": 66,
     "claims_withheld_low_confidence": 51,
     "claims_rejected_implausible": 4
   },
   "signals": [
+    {
+      "fuel": "ago",
+      "price": 1400.0,
+      "unit": "NGN/litre",
+      "price_type": "ex_depot",
+      "price_type_inferred": false,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": null,
+      "marketer_label": null,
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-17T10:19:58Z",
+      "last_reported_at": "2026-12-17T10:19:58Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 3277.47,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Nigerian NewsDirect",
+          "title": "Depot owners cut diesel price to ₦1,400",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMTJlUW5ieHlEc2EzcmpZOUJDd2dOTFFIOExKNFFsRlVkRW9TcE5TLXJ0WEVobndUSDhfcnVWTVgyQkl3Qlo4WEt6YWNTRS1TVERIM3kwTXpmdXViMVRVQ0hxZ3FVdzJ3QXctMUZWRXJkQjJZVmhTSUFGYjZSaFlhcDNoRGc?oc=5",
+          "published_at": "2026-12-17T10:19:58Z"
+        }
+      ]
+    },
+    {
+      "fuel": "ago",
+      "price": 1380.0,
+      "unit": "NGN/litre",
+      "price_type": "ex_depot",
+      "price_type_inferred": false,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "dangote",
+      "marketer_label": "Dangote Refinery",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-17T07:17:24Z",
+      "last_reported_at": "2026-12-17T08:00:50Z",
+      "outlets": 2,
+      "nbs_reference": {
+        "price": 3277.47,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Legit.ng",
+          "title": "Dangote Refinery Cuts Diesel Price by N120 to N1,380 Per Litre, Undercuts Private Depots",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0pCSHNDWDk1dmlQSFFDZjAtblBldTlVMFlzRFZRM3M4U18xWXNUelp5b1pkRXdpamY0R0NLZndCalZQeFRoRV9UajAtUUpqMWl2T1dkR3g1MFJncWptU1UyVC1acUhNWGN4a2hIeVZRM0lwWnhxV19MTDFSV3ViSk5YUHotR3Nubm50bVBLVE93LWpyS0xPT0EwdVNSXzdybmtYWnkyclpjWEs2NUdhV09rSE1jaHo3SFMyUHE2cV92YU9RM1YwSmJXSmREQQ?oc=5",
+          "published_at": "2026-12-17T07:17:24Z"
+        },
+        {
+          "outlet": "TheRadar",
+          "title": "Dangote diesel gantry price cut to ₦1,380 a litre",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVUlHcS01WXVBZEx0MHZmVXlrZ2pQV0UzT3IxNmcwYzBkMEo4RzhPcVJYOFlEMXJ0VWlraXJoUWtvVGNHQlpvUFZJQ2UxVEotdDJFRTdVbktjYUlBLWUwbmpzc25XdkdxeVFZUFNrSmFqajIzdm80UlZVVFcyRlRUTWNZOXVMUXNLNzNZNlJRRDh3Ti1naHV6V2l0TGpreDVudjJzeEdsNDU5SkZyU2RlUlZnT25XQXhhLWxvcA?oc=5",
+          "published_at": "2026-12-17T08:00:50Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 900.0,
