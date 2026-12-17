@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
     "headlines_stored": 226,
-    "headlines_in_window": 197,
-    "claims_published": 65,
+    "headlines_in_window": 191,
+    "claims_published": 63,
     "claims_withheld_low_confidence": 51,
     "claims_rejected_implausible": 4
   },
@@ -1057,64 +1057,6 @@
           "title": "Dangote Refinery Raises Petrol Price To N1,350 Per Litre",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjM0ZHVBNHZCYlhkYzhiSjhpcE5xVFNwR1lDTElNaXNTLUo2QUFRNF9HenpuTU5Iak9yMmVCT01haEFESjduT1dhRFhUREotbndZSWxWbzN6Y1R0Vm1OQU9RejJuR180eHc5d1RkSjR3SElzX0x0dWZNSi1fMkV6VU9Ya1c?oc=5",
           "published_at": "2026-11-03T08:00:00Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1210.0,
-      "unit": "NGN/litre",
-      "price_type": "ex_depot",
-      "price_type_inferred": true,
-      "state": null,
-      "state_slug": null,
-      "place": null,
-      "marketer": "dangote",
-      "marketer_label": "Dangote Refinery",
-      "direction": "down",
-      "previous_price": null,
-      "first_reported_at": "2026-11-02T13:20:07Z",
-      "last_reported_at": "2026-11-02T13:20:07Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1596.25,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "Naija News",
-          "title": "Dangote Refinery Cuts Petrol Price To ₦1,210/Litre",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbzA1RFVOMTNlQkxfWXc0N3AwaUxWTjJ3UDlxalY5UzJDME1nYVBoUGtFU3NHc0l5MG5rZlBtM0lZS3p1cHN5TGhwWmU0OUNJcHNTZmk3OUdfYnVvbFZLVGIzVjlPVmRlbDY4aVNod2hQajlaNUNfOVRwdk1rWFFyMGhhWHctd090NXJYeWMzX05rdHFjNVFWNFIwUQ?oc=5",
-          "published_at": "2026-11-02T13:20:07Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1215.0,
-      "unit": "NGN/litre",
-      "price_type": "ex_depot",
-      "price_type_inferred": true,
-      "state": null,
-      "state_slug": null,
-      "place": null,
-      "marketer": "dangote",
-      "marketer_label": "Dangote Refinery",
-      "direction": "down",
-      "previous_price": null,
-      "first_reported_at": "2026-11-02T11:51:52Z",
-      "last_reported_at": "2026-11-02T11:51:52Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1596.25,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "Legit.ng",
-          "title": "Dangote Cuts Petrol Price to N1,215 as NNPC, MRS, Other Filling Stations Prepare New Rates",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQWJOckhlcndMT21wQl9oenJERkVZNVhHLUIwLVVyV29VaFNoU0hZdnRZbmJxV1lLWC13b0ZMcmNzWllFU0dwVFVkMGVieXRmNkFsbEpqZ3ZFVTRqVWFzWTVzcE1PQ2JENDFBNlY4V0Y5T3ExV3RwOGwybXdmTE9FY0hXcUE5cXBjNXUydGRVdVFOMGt2UWRFWWp2UDRrWEhuTlJITldwbFBEVXVfXzJ3U1VNWHFCdkd6MUpzOFB3?oc=5",
-          "published_at": "2026-11-02T11:51:52Z"
         }
       ]
     }
