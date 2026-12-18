@@ -4,13 +4,54 @@
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 239,
-    "headlines_in_window": 202,
-    "claims_published": 73,
+    "headlines_stored": 242,
+    "headlines_in_window": 205,
+    "claims_published": 75,
     "claims_withheld_low_confidence": 51,
-    "claims_rejected_implausible": 4
+    "claims_rejected_implausible": 5
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 1054.0,
+      "unit": "NGN/litre",
+      "price_type": "ex_depot",
+      "price_type_inferred": false,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "dangote",
+      "marketer_label": "Dangote Refinery",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-17T12:00:27Z",
+      "last_reported_at": "2026-12-18T20:06:00Z",
+      "outlets": 3,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "THISAGE",
+          "title": "Dangote Refinery Cuts Petrol Price by ₦28, Sells at ₦1,054 Per Litre",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1FxNEtmZVEwREJVTWZUcW52cFc2R3d0Qm9xTVpkMzBOY3o3bTZIU2oxanJESnN2TEFxYnR5bU1kSFlIX2xQOVQtbUdmSUNubUQ0dmttVGtLaWxrdWVBNHFoOWk3cTZBeDVCVnFFYm1obVdYdS1CX3l2bzltVTRRRHA2YWZKNGtvN0ZIV1RaTjIzSlhxd3Z2LXJNNXE3TFlrNVNyQmxWWlJEUQ?oc=5",
+          "published_at": "2026-12-17T12:00:27Z"
+        },
+        {
+          "outlet": "Nigerian Bulletin",
+          "title": "Dangote Refinery Cuts Petrol Gantry Price to ₦1,054 a Litre",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHhxLU1kbWpPZWJnT3NMT0xldE1lRFozVHRKNl85Q3ZoZ212b21nVy1mNnVpUFVEcHpvaFNrUTV0eE9MQTUzVC1jdzI4QV9vZ3ZZeER3NnJFSkdhU24wRWpMMUVMSWxTdFNDM0tiLWo3ODhBTUtkMXEzYzNOUUU5SnEzN3c2RHlZeFhaTWNXeF9IRXVjQk1ZYnBJdmtYU0dzZEd6aWZuU0RySUk?oc=5",
+          "published_at": "2026-12-18T08:10:07Z"
+        },
+        {
+          "outlet": "Brand Icon Image",
+          "title": "Petrol Prices Drop Again as Dangote Cuts Gantry Price to N1,054",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWUFiQXZFWUU2eWtVZzJacE9hMVcyUjlDT21UVnNBSXlpYTFyU3pXMWFWcm5DZVNXRDJ0SDY2TmxyRmNISDVacFhYcXlNcTN3Sk9HMjluUUNxbFNMMV9pTm5tcEdRS0tjRlZ0NDlELWZ3eElpRXlnejd3cVd6ZHRObkxMVm9udw?oc=5",
+          "published_at": "2026-12-18T20:06:00Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1060.0,
@@ -136,35 +177,6 @@
           "title": "Dangote petrol cut: gantry ₦1,082, pumps ₦1,179-₦1,240",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajdnQkFHOGZ0WWNsN2JtNWZrWFgyenJSM3QwSm5CTXI2MGxsbjdEelJOVEFJX1VBN2g4cWFLemNTM1pJbXhnb1k0a3o0VnRxM3JkOXphaGVKeEoyVUtiTHFBZW1IdC1qS09XOGg5WWFhYVN5RnN3TlR1UkprWTJLYzRMS2diUlkyY0Vwd19KQ0pMcHJTWXpsWVp2NGl3cUJ6OGpfZTdZQ21qZzA3?oc=5",
           "published_at": "2026-12-17T20:31:15Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1054.0,
-      "unit": "NGN/litre",
-      "price_type": "ex_depot",
-      "price_type_inferred": true,
-      "state": null,
-      "state_slug": null,
-      "place": null,
-      "marketer": "dangote",
-      "marketer_label": "Dangote Refinery",
-      "direction": "down",
-      "previous_price": null,
-      "first_reported_at": "2026-12-17T12:00:27Z",
-      "last_reported_at": "2026-12-17T12:00:27Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1596.25,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "THISAGE",
-          "title": "Dangote Refinery Cuts Petrol Price by ₦28, Sells at ₦1,054 Per Litre",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb1FxNEtmZVEwREJVTWZUcW52cFc2R3d0Qm9xTVpkMzBOY3o3bTZIU2oxanJESnN2TEFxYnR5bU1kSFlIX2xQOVQtbUdmSUNubUQ0dmttVGtLaWxrdWVBNHFoOWk3cTZBeDVCVnFFYm1obVdYdS1CX3l2bzltVTRRRHA2YWZKNGtvN0ZIV1RaTjIzSlhxd3Z2LXJNNXE3TFlrNVNyQmxWWlJEUQ?oc=5",
-          "published_at": "2026-12-17T12:00:27Z"
         }
       ]
     },
