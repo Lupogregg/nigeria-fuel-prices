@@ -1,16 +1,103 @@
 {
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 231,
-    "headlines_in_window": 196,
-    "claims_published": 67,
+    "headlines_stored": 234,
+    "headlines_in_window": 197,
+    "claims_published": 69,
     "claims_withheld_low_confidence": 51,
     "claims_rejected_implausible": 4
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 1240.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": false,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "dangote",
+      "marketer_label": "Dangote Refinery",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-17T20:31:15Z",
+      "last_reported_at": "2026-12-17T20:31:15Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "TheRadar",
+          "title": "Dangote petrol cut: gantry ₦1,082, pumps ₦1,179-₦1,240",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajdnQkFHOGZ0WWNsN2JtNWZrWFgyenJSM3QwSm5CTXI2MGxsbjdEelJOVEFJX1VBN2g4cWFLemNTM1pJbXhnb1k0a3o0VnRxM3JkOXphaGVKeEoyVUtiTHFBZW1IdC1qS09XOGg5WWFhYVN5RnN3TlR1UkprWTJLYzRMS2diUlkyY0Vwd19KQ0pMcHJTWXpsWVp2NGl3cUJ6OGpfZTdZQ21qZzA3?oc=5",
+          "published_at": "2026-12-17T20:31:15Z"
+        }
+      ]
+    },
+    {
+      "fuel": "pms",
+      "price": 1179.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": false,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "dangote",
+      "marketer_label": "Dangote Refinery",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-17T20:31:15Z",
+      "last_reported_at": "2026-12-17T20:31:15Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "TheRadar",
+          "title": "Dangote petrol cut: gantry ₦1,082, pumps ₦1,179-₦1,240",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajdnQkFHOGZ0WWNsN2JtNWZrWFgyenJSM3QwSm5CTXI2MGxsbjdEelJOVEFJX1VBN2g4cWFLemNTM1pJbXhnb1k0a3o0VnRxM3JkOXphaGVKeEoyVUtiTHFBZW1IdC1qS09XOGg5WWFhYVN5RnN3TlR1UkprWTJLYzRMS2diUlkyY0Vwd19KQ0pMcHJTWXpsWVp2NGl3cUJ6OGpfZTdZQ21qZzA3?oc=5",
+          "published_at": "2026-12-17T20:31:15Z"
+        }
+      ]
+    },
+    {
+      "fuel": "pms",
+      "price": 1082.0,
+      "unit": "NGN/litre",
+      "price_type": "ex_depot",
+      "price_type_inferred": false,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "dangote",
+      "marketer_label": "Dangote Refinery",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-17T20:31:15Z",
+      "last_reported_at": "2026-12-17T20:31:15Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "TheRadar",
+          "title": "Dangote petrol cut: gantry ₦1,082, pumps ₦1,179-₦1,240",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajdnQkFHOGZ0WWNsN2JtNWZrWFgyenJSM3QwSm5CTXI2MGxsbjdEelJOVEFJX1VBN2g4cWFLemNTM1pJbXhnb1k0a3o0VnRxM3JkOXphaGVKeEoyVUtiTHFBZW1IdC1qS09XOGg5WWFhYVN5RnN3TlR1UkprWTJLYzRMS2diUlkyY0Vwd19KQ0pMcHJTWXpsWVp2NGl3cUJ6OGpfZTdZQ21qZzA3?oc=5",
+          "published_at": "2026-12-17T20:31:15Z"
+        }
+      ]
+    },
     {
       "fuel": "ago",
       "price": 1400.0,
@@ -1098,35 +1185,6 @@
           "title": "Petrol climbs to N1,370/litre in Lagos following fresh depot price increases of N75",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSWdKZ1ZmSDI1eDdibWd0OTMwWVNlYUptcFdxZEJyZXhneGNDTVJvRk9LZ1B3N041Q2dVNXVzemhhaVYyeTBBZ1dmel9KTmYwYmpjRDBhTVR5MTRaVHIycEx4anVRTW9jSEljWnltSUpQNGNjR21MVVh3VmxOVWV3dnM0bmNHYThqOXlpQXdmOVdEakdDMUNGWDZYZks0S3Byai1DRmlIRjk?oc=5",
           "published_at": "2026-11-04T18:31:48Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1350.0,
-      "unit": "NGN/litre",
-      "price_type": "ex_depot",
-      "price_type_inferred": true,
-      "state": null,
-      "state_slug": null,
-      "place": null,
-      "marketer": "dangote",
-      "marketer_label": "Dangote Refinery",
-      "direction": "up",
-      "previous_price": null,
-      "first_reported_at": "2026-11-03T08:00:00Z",
-      "last_reported_at": "2026-11-03T08:00:00Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1596.25,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "The Trumpet Newspaper Nigeria",
-          "title": "Dangote Refinery Raises Petrol Price To N1,350 Per Litre",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcjM0ZHVBNHZCYlhkYzhiSjhpcE5xVFNwR1lDTElNaXNTLUo2QUFRNF9HenpuTU5Iak9yMmVCT01haEFESjduT1dhRFhUREotbndZSWxWbzN6Y1R0Vm1OQU9RejJuR180eHc5d1RkSjR3SElzX0x0dWZNSi1fMkV6VU9Ya1c?oc=5",
-          "published_at": "2026-11-03T08:00:00Z"
         }
       ]
     }
