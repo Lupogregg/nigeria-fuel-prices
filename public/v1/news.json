@@ -4,10 +4,10 @@
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 242,
-    "headlines_in_window": 201,
+    "headlines_stored": 243,
+    "headlines_in_window": 202,
     "claims_published": 74,
-    "claims_withheld_low_confidence": 50,
+    "claims_withheld_low_confidence": 51,
     "claims_rejected_implausible": 5
   },
   "signals": [
