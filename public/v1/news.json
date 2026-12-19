@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
     "headlines_stored": 242,
-    "headlines_in_window": 205,
-    "claims_published": 75,
-    "claims_withheld_low_confidence": 51,
+    "headlines_in_window": 201,
+    "claims_published": 74,
+    "claims_withheld_low_confidence": 50,
     "claims_rejected_implausible": 5
   },
   "signals": [
@@ -1238,35 +1238,6 @@
           "title": "NNPC Cuts Petrol Price to ₦1,325 in Abuja, ₦1,355 in Lagos as Pump Prices Vary Across Stations",
           "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82bVlSbHRWNTFkYmQ3aFIybTRSMDZtZ2NBRm5BalRWV3NIRHdZVFVxTUxEaXNSSzBIR2hqaURRQ0NXN0VsU3V2VnhibTRrUGV1cTJFRjkzQ1hxTEh0SVJWV1JhUUc4Qk9SRi04WUhhUTlFS3E0UnROWA?oc=5",
           "published_at": "2026-11-09T15:48:51Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1370.0,
-      "unit": "NGN/litre",
-      "price_type": "pump",
-      "price_type_inferred": true,
-      "state": "Lagos",
-      "state_slug": "lagos",
-      "place": "Lagos",
-      "marketer": null,
-      "marketer_label": null,
-      "direction": "up",
-      "previous_price": null,
-      "first_reported_at": "2026-11-04T18:31:48Z",
-      "last_reported_at": "2026-11-04T18:31:48Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1561.22,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "TG NEWS",
-          "title": "Petrol climbs to N1,370/litre in Lagos following fresh depot price increases of N75",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSWdKZ1ZmSDI1eDdibWd0OTMwWVNlYUptcFdxZEJyZXhneGNDTVJvRk9LZ1B3N041Q2dVNXVzemhhaVYyeTBBZ1dmel9KTmYwYmpjRDBhTVR5MTRaVHIycEx4anVRTW9jSEljWnltSUpQNGNjR21MVVh3VmxOVWV3dnM0bmNHYThqOXlpQXdmOVdEakdDMUNGWDZYZks0S3Byai1DRmlIRjk?oc=5",
-          "published_at": "2026-11-04T18:31:48Z"
         }
       ]
     }
