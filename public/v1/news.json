@@ -4,13 +4,42 @@
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 247,
-    "headlines_in_window": 205,
-    "claims_published": 75,
+    "headlines_stored": 252,
+    "headlines_in_window": 210,
+    "claims_published": 76,
     "claims_withheld_low_confidence": 51,
     "claims_rejected_implausible": 5
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 1190.0,
+      "unit": "NGN/litre",
+      "price_type": "pump",
+      "price_type_inferred": true,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": "mrs",
+      "marketer_label": "MRS",
+      "direction": "down",
+      "previous_price": null,
+      "first_reported_at": "2026-12-19T20:28:00Z",
+      "last_reported_at": "2026-12-19T20:28:00Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Brand Icon Image",
+          "title": "MRS Cuts Petrol Price by N53 to N1,190 Per Litre After BrandIconImage Report",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORTd1OVFxNjNIYWI0eXFQSjlaYmcxQlhLaVFCNG54dW5GV2FxTjFIRWg3Um9BajN1M3hxSXl3aG9SNEVFOVN5MW40Ml91emZQRXBNSjBPTWpYbFR0c0F3N19JekMySWtWcVQ4c0Y0QW9hYWM0NnhZNkNLRVlPemxhUktZdUJER0li?oc=5",
+          "published_at": "2026-12-19T20:28:00Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1190.0,
