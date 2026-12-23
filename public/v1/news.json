@@ -1,16 +1,51 @@
 {
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 270,
-    "headlines_in_window": 228,
-    "claims_published": 80,
+    "headlines_stored": 272,
+    "headlines_in_window": 230,
+    "claims_published": 82,
     "claims_withheld_low_confidence": 53,
     "claims_rejected_implausible": 7
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 1100.0,
+      "unit": "NGN/litre",
+      "price_type": "ex_depot",
+      "price_type_inferred": false,
+      "state": null,
+      "state_slug": null,
+      "place": null,
+      "marketer": null,
+      "marketer_label": null,
+      "direction": "up",
+      "previous_price": null,
+      "first_reported_at": "2026-12-23T03:42:57Z",
+      "last_reported_at": "2026-12-23T03:44:00Z",
+      "outlets": 2,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "LEADERSHIP Newspapers",
+          "title": "Fresh Pressure On Pump Prices As Depots Raise Petrol To N1,100/Litre",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdzh0Qmo3SV8ySVMyMjhiWkZNUTBuX04tMDNhbW14Q3J6MnNqamNjY3NxeWlUM2NQWHl6eHhVOWlFTmJKaEY3dTV5MWtNQXBWYXpwb1VQUEtva0J0aWppS2hPdHR4bFVtd3VRMXdQTnJIRWItVFA0R0dmNkRBSWlQYkxVNE1ZYXFLTFNwNFBhNUlBTVI4?oc=5",
+          "published_at": "2026-12-23T03:42:57Z"
+        },
+        {
+          "outlet": "Head Topics",
+          "title": "Fresh Pressure On Pump Prices As Depots Raise Petrol To N1,100/Litre",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN0tzLXZOdDVaWEZYcENfdFFCZkhROGJSMWZrdGQ5XzNDVm1EX0tiNWRZOVN3UVpKMXB4Znh1V3VHdk1kNDBFNUtkYm5JMWlkdFZ3Y0VFNU9yMFJVNVQ1RVJ1LUhHVUVDQXFib0g1TUVXbTNBeEdZc3prNk1pSEd6U0tzcG5kaWZYaXJWelRLSWV4ZEtkOFdmaVpGMA?oc=5",
+          "published_at": "2026-12-23T03:44:00Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1100.0,
