@@ -1536,7 +1536,7 @@
     }
   },
   "news_signals": {
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
     "signals": [
       {
@@ -1790,26 +1790,14 @@
         "marketer_label": "NNPC",
         "direction": "down",
         "previous_price": null,
-        "first_reported_at": "2026-11-09T15:48:51Z",
+        "first_reported_at": "2026-11-11T09:49:55Z",
         "last_reported_at": "2026-11-11T09:49:55Z",
-        "outlets": 2,
+        "outlets": 1,
         "nbs_reference": {
           "price": 1561.22,
           "period": "2026-05"
         },
         "headlines": [
-          {
-            "outlet": "The Trumpet Newspaper",
-            "title": "NNPC Cuts Petrol Price to ₦1,325 in Abuja, ₦1,355 in Lagos as Pump Prices Vary Across Stations",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82bVlSbHRWNTFkYmQ3aFIybTRSMDZtZ2NBRm5BalRWV3NIRHdZVFVxTUxEaXNSSzBIR2hqaURRQ0NXN0VsU3V2VnhibTRrUGV1cTJFRjkzQ1hxTEh0SVJWV1JhUUc4Qk9SRi04WUhhUTlFS3E0UnROWA?oc=5",
-            "published_at": "2026-11-09T15:48:51Z"
-          },
-          {
-            "outlet": "The Trumpet Newspaper Nigeria",
-            "title": "NNPC Cuts Petrol Price to ₦1,325 in Abuja, ₦1,355 in Lagos as Pump Prices Vary Across Stations",
-            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE82bVlSbHRWNTFkYmQ3aFIybTRSMDZtZ2NBRm5BalRWV3NIRHdZVFVxTUxEaXNSSzBIR2hqaURRQ0NXN0VsU3V2VnhibTRrUGV1cTJFRjkzQ1hxTEh0SVJWV1JhUUc4Qk9SRi04WUhhUTlFS3E0UnROWA?oc=5",
-            "published_at": "2026-11-09T15:48:51Z"
-          },
           {
             "outlet": "The Trumpet Newspaper",
             "title": "NNPC Petrol Price Reduction in Abuja: ₦1,325 Per Litre, Lagos ₦1,355 (New Pump Prices)",
