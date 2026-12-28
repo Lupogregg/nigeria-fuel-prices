@@ -4,13 +4,42 @@
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 302,
-    "headlines_in_window": 243,
-    "claims_published": 71,
-    "claims_withheld_low_confidence": 73,
+    "headlines_stored": 312,
+    "headlines_in_window": 253,
+    "claims_published": 72,
+    "claims_withheld_low_confidence": 76,
     "claims_rejected_implausible": 6
   },
   "signals": [
+    {
+      "fuel": "pms",
+      "price": 1243.0,
+      "unit": "NGN/litre",
+      "price_type": "ex_depot",
+      "price_type_inferred": true,
+      "state": "FCT",
+      "state_slug": "fct",
+      "place": "Abuja",
+      "marketer": "dangote",
+      "marketer_label": "Dangote Refinery",
+      "direction": "up",
+      "previous_price": null,
+      "first_reported_at": "2026-12-28T18:11:15Z",
+      "last_reported_at": "2026-12-28T18:11:15Z",
+      "outlets": 1,
+      "nbs_reference": {
+        "price": 1596.25,
+        "period": "2026-05"
+      },
+      "headlines": [
+        {
+          "outlet": "Freedom Online",
+          "title": "Abuja Petrol Prices Hit ₦1,243 per Litre Despite Dangote Refinery Price Cuts",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaDVzeExQd0dVbHlZR0h6eEFaMHd3X182LVFmSVJERFVoMml0TllCNUlMczhPdWNWM2hPMHJMNjQ4RE9HeEE5ZXprZm1xbE50bDV2TVh5ZzhTcWhQbFh3dVpRcFQxaDZWMnpKMFc1alpRaTVvZG40SlVUWU5JQXB5MHpRSGlXSFhPU0ZGRTB3ZW51c3UxT3NwZWJUeExjWDhRYWJvNkd3WVhRRmQ2dEw2UzdjOA?oc=5",
+          "published_at": "2026-12-28T18:11:15Z"
+        }
+      ]
+    },
     {
       "fuel": "pms",
       "price": 1100.0,
