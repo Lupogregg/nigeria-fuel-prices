@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
-    "headlines_stored": 321,
-    "headlines_in_window": 261,
-    "claims_published": 72,
+    "headlines_stored": 322,
+    "headlines_in_window": 254,
+    "claims_published": 68,
     "claims_withheld_low_confidence": 81,
     "claims_rejected_implausible": 7
   },
@@ -1154,43 +1154,25 @@
       "marketer_label": "Dangote Refinery",
       "direction": "down",
       "previous_price": null,
-      "first_reported_at": "2026-11-16T07:16:12Z",
+      "first_reported_at": "2026-11-17T18:09:46Z",
       "last_reported_at": "2026-11-18T09:43:21Z",
-      "outlets": 5,
+      "outlets": 2,
       "nbs_reference": {
         "price": 1596.25,
         "period": "2026-05"
       },
       "headlines": [
         {
-          "outlet": "The Gazelle News",
-          "title": "Dangote Refinery Reduces Petrol Price to N1,159 per litre",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFMzRTBsVExkbktGSXc0LVdEQ3k3TEZSUnoyNXZ2ODJlTFhibWtFaGdTU3hVSDhieGEwTHBZWjhSb3hhYlpxb09lenRzcm1ldnJHY2pDbXVvbjNKcmJORTNxZEZMWC1MMmE3UDhIYUl5MlN2VXRjX2hrMFR3dl83NnJmbF9JUHdLOHdXdVZ1b3kxdw?oc=5",
-          "published_at": "2026-11-16T07:16:12Z"
-        },
-        {
-          "outlet": "Brand Icon Image",
-          "title": "Dangote Refinery Slashes Petrol Gantry Price by N51 to N1,159 Per Litre",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSWlzSnh4UDVjUGl4azlHSVZJdml3ZUNxTU5qNGJPTWNfRzdrNmZrSlA4eF9OWUUwdFJiWm1FMGM5NmJTQUVHaC1MY0xNN2RBX0FlRTdTZWlOS2M0MlRiblJhZGNSdkRQa1dURFNNRzlxZnlneXMtQnI4SU9hdEtMYmRfRlN3emxTTnc?oc=5",
-          "published_at": "2026-11-16T13:26:00Z"
-        },
-        {
-          "outlet": "MSME Africa",
-          "title": "Dangote Refinery Reduces Petrol Price by N51 to N1,159 Per Litre",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN1lpZVJmcG8zRnJuY1Frd1d3ckVVMHRwX3dmZmQ5bHNnMDhvc1BES3NVWmZXaG1uZTROR3FVVlNDdk1zV0dMaDU0OXAzc29KdTFPUHB2VVE0RGJFZ3FQaks4czRQUVhDb2RKQmYwczhuSXJYRzhIdG52TVMwaUlaSTBMVEY3Q3R1V0NlNkRHc3N6cWtDSURMeQ?oc=5",
-          "published_at": "2026-11-16T18:10:02Z"
-        },
-        {
-          "outlet": "thestreetjournal.org",
-          "title": "Dangote Refinery cuts petrol price by ₦51 to ₦1,159 per litre",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa181anllS3RLVUN3ZHF2MWUwNE5hNmh1ZG1ZRENja0IyVHVpeDYzVGFiR0JJUXBDLXN6eG5YZ0hsdzBRMEdQeHRQajJkQ3hEck51MUJEX2NkUmY4NUdySlJXUm5nX29vWkZGcTdCVlBaOUlHRUcwWjdTYlNNR3BTTWczV0k4TnFjMENSWE91S3lZTGJzai1JRTBpaTg2UENIX2d5bHlXa3ZJUQ?oc=5",
-          "published_at": "2026-11-16T19:26:38Z"
-        },
-        {
           "outlet": "MSME Africa",
           "title": "Petrol Prices Drop Again in Nigeria: New NNPC, MRS and AP Prices as Dangote Cuts Fuel Price to ₦1,159",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTjFZVWlQMlRTN0V2RjhIaXRid2RFWTlheW5IYk5hMkJmVWhtamZaQVFhZHVMeVdONVpaLVlXZEZJQzlQNGV3MXYybDd6LTJiY3R6Q2dVR0pBdzhYeTM4b2tkSjRXZGUwY054Tzg1QUtaUnF4bUFEelFzODktMDM3UkpPUi1vN3RPTk9RS3loVGtlTXVFak9yb0J2aVhlRUJoVlNGLWhZRnk0UjZOdXNiMU1NYmMxcEt2bUdmNlViSnFSSk1ocUhTNy1pbDJpNlBIMXc?oc=5",
           "published_at": "2026-11-17T18:09:46Z"
+        },
+        {
+          "outlet": "Investors King",
+          "title": "Petrol Marketers Begin Price Cuts After Dangote Refinery Reduces Gantry Rate to N1,159",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblFhTGxIeDgtQVY3b0x2bGhXVGhjTFlyOFBSbHRHUzBZVGtQWmk4dUVYaGgtX1Z5LVM4cmt6YzBfQVZ4NlBfY0NLUGE1SHFmQkFYcW1JX05lbW5VaUVOS04td01RMnJhWG41S3VsVHlkN3B4WVVmbmFSYTZnM0dSNnJtdE9jYUhYY2ozX0JmRXFUbHd2VjZoVGEzMW5mNUhBNVNWSm1fdU1rU18zbEZsSWl6RndzQ1JGdzZYbHVRb205VDF5Z1HSAcYBQVVfeXFMTm5RYUxsSHg4LUFWN29MdmxoV1RoY0xZcjhQUmx0R1MwWVRrUFppOHVFWGhoLV9WeS1TOHJremMwX0FWeDZQX2NDS1BhNUhxZkJBWHFtSV9OZW1uVWlFTktOLXdNUTJyYVhuNUt1bFR5ZDdweFlVZm5hUmE2ZzNHUjZybXRPY2FIWGNqM19CZkVxVGx3dlY2aFRhMzFuZjVIQTVTVkptX3VNa1NfM2xGbElpekZ3c0NSRnc2WGx1UW9tOVQxeWdR?oc=5",
+          "published_at": "2026-11-18T09:43:21Z"
         }
       ]
     },
