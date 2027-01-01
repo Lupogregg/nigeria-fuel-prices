@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
     "headlines_stored": 324,
-    "headlines_in_window": 256,
-    "claims_published": 68,
+    "headlines_in_window": 247,
+    "claims_published": 66,
     "claims_withheld_low_confidence": 83,
     "claims_rejected_implausible": 8
   },
@@ -1154,20 +1154,14 @@
       "marketer_label": "Dangote Refinery",
       "direction": "down",
       "previous_price": null,
-      "first_reported_at": "2026-11-17T18:09:46Z",
+      "first_reported_at": "2026-11-18T09:43:21Z",
       "last_reported_at": "2026-11-18T09:43:21Z",
-      "outlets": 2,
+      "outlets": 1,
       "nbs_reference": {
         "price": 1596.25,
         "period": "2026-05"
       },
       "headlines": [
-        {
-          "outlet": "MSME Africa",
-          "title": "Petrol Prices Drop Again in Nigeria: New NNPC, MRS and AP Prices as Dangote Cuts Fuel Price to ₦1,159",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTjFZVWlQMlRTN0V2RjhIaXRid2RFWTlheW5IYk5hMkJmVWhtamZaQVFhZHVMeVdONVpaLVlXZEZJQzlQNGV3MXYybDd6LTJiY3R6Q2dVR0pBdzhYeTM4b2tkSjRXZGUwY054Tzg1QUtaUnF4bUFEelFzODktMDM3UkpPUi1vN3RPTk9RS3loVGtlTXVFak9yb0J2aVhlRUJoVlNGLWhZRnk0UjZOdXNiMU1NYmMxcEt2bUdmNlViSnFSSk1ocUhTNy1pbDJpNlBIMXc?oc=5",
-          "published_at": "2026-11-17T18:09:46Z"
-        },
         {
           "outlet": "Investors King",
           "title": "Petrol Marketers Begin Price Cuts After Dangote Refinery Reduces Gantry Rate to N1,159",
@@ -1202,35 +1196,6 @@
           "title": "Petrol drops to N1,289/litre in Lagos as crude oil price falls",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNjl6dWtGdl8tRGo0N0h1ejgyNVcwbVJrRHJEVnpPZkVvSDhuSVdWSU5UdEJwbThrcGFOSTVYZ2F3X1h1ZU1xMWczY2ZJSlVUQWxIRThKVkNlSW9SVHhuQXFpc1BwQUZoTi1YV1Jzc2t3QzFzN05QQnFaeTVwX0VHWVhuU2wzX0k?oc=5",
           "published_at": "2026-11-18T00:30:50Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1067.0,
-      "unit": "NGN/litre",
-      "price_type": "ex_depot",
-      "price_type_inferred": true,
-      "state": null,
-      "state_slug": null,
-      "place": null,
-      "marketer": "dangote",
-      "marketer_label": "Dangote Refinery",
-      "direction": "down",
-      "previous_price": null,
-      "first_reported_at": "2026-11-17T09:47:05Z",
-      "last_reported_at": "2026-11-17T09:47:05Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1596.25,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "Legit News",
-          "title": "N1,067/Litre: Petrol landing cost crashes as Dangote cuts PMS prices",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR0xoTnBXcU43SGxfNFFWcFdpejNHX1dGSDFhbndGdTFTZ2E1dzFvTXExUEdtNm5raVRZb2Q3cDAzVGwwYXMtSFJVN0cteEpIMzZiUUs0X2QxMWVKRU13bG96Mm5QaXRTSjVWVWFCSHhaT3ROZjBlUDFOVzJ1UTV6Z3YwbmxRSExQTTlrSjI5d21DZU5maUQ5S3QwMHMtZm80ZWFKSUpKRnVwUzRoaVFuUk1SQndQdUtJb1o3aG9DdV9tQQ?oc=5",
-          "published_at": "2026-11-17T09:47:05Z"
         }
       ]
     }
