@@ -1,13 +1,13 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "window_days": 45,
   "note": "Prices stated in news headlines, extracted by rule. They are leads, not measurements: a headline may quote one station, one city or a wholesale price. Several outlets carrying the same figure often means one story was republished. Never blended with the NBS averages.",
   "method": "rule-based extraction from headlines; only high-confidence claims are published",
   "counts": {
     "headlines_stored": 324,
-    "headlines_in_window": 247,
-    "claims_published": 66,
-    "claims_withheld_low_confidence": 83,
+    "headlines_in_window": 243,
+    "claims_published": 64,
+    "claims_withheld_low_confidence": 81,
     "claims_rejected_implausible": 8
   },
   "signals": [
@@ -1138,64 +1138,6 @@
           "title": "Dangote Refinery Cuts Petrol Price by ₦60 to ₦1,070 Per Litre",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdWxSUHpraUFla2FfdlpKRTBnYW5yZHVHNXQ5bkNRRVhfOGZsR2hyczFidVU1T1dST1Q5ck8zVkVwWTBiVmw1a1Z5QmxkZDJxWi1sZDFuZ25kcXRra2J3OFFWTFM2ZUNEU0ExZHkwTjNVQXM5dzNTMEdGLUI0dlRvejdRTlBhV2ZEYlVPdGJVLU02YnlOVk93aU91Y0JSNmhN?oc=5",
           "published_at": "2026-11-23T07:54:05Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1159.0,
-      "unit": "NGN/litre",
-      "price_type": "ex_depot",
-      "price_type_inferred": false,
-      "state": null,
-      "state_slug": null,
-      "place": null,
-      "marketer": "dangote",
-      "marketer_label": "Dangote Refinery",
-      "direction": "down",
-      "previous_price": null,
-      "first_reported_at": "2026-11-18T09:43:21Z",
-      "last_reported_at": "2026-11-18T09:43:21Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1596.25,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "Investors King",
-          "title": "Petrol Marketers Begin Price Cuts After Dangote Refinery Reduces Gantry Rate to N1,159",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOblFhTGxIeDgtQVY3b0x2bGhXVGhjTFlyOFBSbHRHUzBZVGtQWmk4dUVYaGgtX1Z5LVM4cmt6YzBfQVZ4NlBfY0NLUGE1SHFmQkFYcW1JX05lbW5VaUVOS04td01RMnJhWG41S3VsVHlkN3B4WVVmbmFSYTZnM0dSNnJtdE9jYUhYY2ozX0JmRXFUbHd2VjZoVGEzMW5mNUhBNVNWSm1fdU1rU18zbEZsSWl6RndzQ1JGdzZYbHVRb205VDF5Z1HSAcYBQVVfeXFMTm5RYUxsSHg4LUFWN29MdmxoV1RoY0xZcjhQUmx0R1MwWVRrUFppOHVFWGhoLV9WeS1TOHJremMwX0FWeDZQX2NDS1BhNUhxZkJBWHFtSV9OZW1uVWlFTktOLXdNUTJyYVhuNUt1bFR5ZDdweFlVZm5hUmE2ZzNHUjZybXRPY2FIWGNqM19CZkVxVGx3dlY2aFRhMzFuZjVIQTVTVkptX3VNa1NfM2xGbElpekZ3c0NSRnc2WGx1UW9tOVQxeWdR?oc=5",
-          "published_at": "2026-11-18T09:43:21Z"
-        }
-      ]
-    },
-    {
-      "fuel": "pms",
-      "price": 1289.0,
-      "unit": "NGN/litre",
-      "price_type": "pump",
-      "price_type_inferred": true,
-      "state": "Lagos",
-      "state_slug": "lagos",
-      "place": "Lagos",
-      "marketer": null,
-      "marketer_label": null,
-      "direction": "down",
-      "previous_price": null,
-      "first_reported_at": "2026-11-18T00:30:50Z",
-      "last_reported_at": "2026-11-18T00:30:50Z",
-      "outlets": 1,
-      "nbs_reference": {
-        "price": 1561.22,
-        "period": "2026-05"
-      },
-      "headlines": [
-        {
-          "outlet": "The Sun Nigeria",
-          "title": "Petrol drops to N1,289/litre in Lagos as crude oil price falls",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNjl6dWtGdl8tRGo0N0h1ejgyNVcwbVJrRHJEVnpPZkVvSDhuSVdWSU5UdEJwbThrcGFOSTVYZ2F3X1h1ZU1xMWczY2ZJSlVUQWxIRThKVkNlSW9SVHhuQXFpc1BwQUZoTi1YV1Jzc2t3QzFzN05QQnFaeTVwX0VHWVhuU2wzX0k?oc=5",
-          "published_at": "2026-11-18T00:30:50Z"
         }
       ]
     }
